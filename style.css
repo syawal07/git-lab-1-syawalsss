@@ -1,7 +1,7 @@
 body {
     font-family: Arial, sans-serif;
     margin: 20px;
-    bakground-ccolor: #f0f0f0;
+    background-color: #f0f0f0;
 }
 h1 {
     color: #333;
@@ -31,4 +31,13 @@ button {
 }
 button:hover {
     transform: scale(1.05);
+
+/* New Animations */
+.fade-in {
+    animation: fadeIn 0.5s;
+}
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
 }
